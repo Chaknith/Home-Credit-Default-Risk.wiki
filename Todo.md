@@ -7,7 +7,11 @@
 - Experiment with transformer architectures and compare their performance with baseline models (e.g., decision trees).
 
 # Hugging Face Space Improvements
-- Optional sliders on Hugging Face Space to explore how changes in feature values affect model predictions and sensitivity. 
+- Allow the user to modify selected important features and see how the prediction changes.
+  - SHAP values should be recomputed for the modified inputs.
+  - Ensure that when a user updates any feature, the Predict button uses the new values.
+  - Reset the sliders and modified state whenever a different customer is selected.
+
 Enhance the interface with visualizations:
 
 ## Predicted vs Actual Scatter Plot

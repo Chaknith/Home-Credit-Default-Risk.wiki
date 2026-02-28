@@ -1,4 +1,6 @@
-# Todo
+- Can turn the what if section into a true place to input only the available data by filling the missing input data as follows:
+  - numeric: mean or median
+  - categorical: most frequent
 
 ## Feature Engineering & Data Utilization
 - Add more feature engineering.
